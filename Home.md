@@ -47,7 +47,8 @@ B2. Click vào icon ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORI
 + ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_screen.PNG) : chụp màn hình lỗi 
 + ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_record.PNG) : quay video các trường hợp xảy ra lỗi 
 + ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_report.PNG) : mở dialog giúp user đóng góp các ý kiến dành cho trường hợp lỗi mà họ đang gặp phải 
-+  : button đóng. 
++ ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/close_border.png) : button đóng. 
+
 B3. Click icon  ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/close_border.png) -> ẩn ds các button các button thành phần để sử dụng dành cho chức năng user report
 
  ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/report_2.png)
@@ -56,13 +57,18 @@ B3. Click icon  ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/bl
 
 B1. Click vào icon  ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_screen.PNG)   để chụp lại ảnh màn hình hiện tại -> Ảnh vừa được chụp sẽ được hiện trên màn hình.
  
-B2. Click vào icon ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/close.png) ->  ảnh chụp màn hình vừa được chụp sẽ được thêm trực tiếp vào dialog đóng góp ý kiến của chức năng report. Ngược lại, click vào  -> hủy thêm hình ảnh vào dialog đóng góp ý kiến  của chức năng report.
+B2. Click vào icon ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/paster.PNG) ->  ảnh chụp màn hình vừa được chụp sẽ được thêm trực tiếp vào dialog đóng góp ý kiến của chức năng report. Ngược lại, click vào ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/close.png) -> hủy thêm hình ảnh vào dialog đóng góp ý kiến  của chức năng report.
  
  ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/report_3.png)
 
 ### 3. Quay phim màn hình
 
-B1. Click vào icon   ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_record.PNG)  để quay phim lại các thao tác hiện tại của người dùng -> Clip vừa được quay sẽ được lưu trong bộ nhớ của thiết bị di động.
+B1. Click vào icon   ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_record.PNG)  -> Xuất hiện một dialog yêu cầu cấp quyền để thực hiện quay màn hình
+
+![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/report_9.PNG)
+
+B2. Click vào icon   ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/chophep.PNG)  để tiến hành quay phim lại các thao tác hiện tại của người dùng.
+-> Clip vừa được quay sẽ được lưu trong bộ nhớ của thiết bị di động.
 
 ### 4. Dialog đóng góp ý kiến trường hợp lỗi
 
