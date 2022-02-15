@@ -3,15 +3,19 @@ Người có thể phản hồi dùng phản hồi các trường hợp lỗ
 
 ## B.Hướng dẫn sử dụng 
 ### 1. Báo lỗi cho ISC
-
+ Các chức năng:
+* Chụp màn hình lỗi.
+* Quay thao tác mô tả lỗi.
+* Nhập thông tin mô tả lỗi ( có kèm theo vị trí hiện tại).
+ 
 B1. Click icon app  mobimap fcam trên thiết bị điện thoại -> Hiển thị MH Login
 
  ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/report_1.png)
  
 B2. Click vào icon ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/report.PNG)  -> Hiển thị hiện các button thành phần để sử dụng dành cho chức năng user report gồm: 
 + ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_screen.PNG) : chụp màn hình lỗi 
-+ ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_record.PNG) : quay video các trường hợp xảy ra lỗi 
-+ ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_report.PNG) : mở dialog giúp user đóng góp các ý kiến dành cho trường hợp lỗi mà họ đang gặp phải 
++ ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_record.PNG) : quay thao tác mô tả lỗi 
++ ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_report.PNG) : mở Hộp nhập thông tin user đóng góp các ý kiến dành cho trường hợp lỗi đang gặp phải. 
 + ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/close_border.png) : button đóng. 
 
 B3. Click icon  ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/close_border.png) -> ẩn ds các button các button thành phần để sử dụng dành cho chức năng user report
