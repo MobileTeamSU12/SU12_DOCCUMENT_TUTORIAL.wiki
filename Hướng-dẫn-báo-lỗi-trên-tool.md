@@ -16,7 +16,7 @@ B2. Click vào icon ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORI
 + ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_screen.PNG) : chụp màn hình lỗi 
 + ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_record.PNG) : quay thao tác mô tả lỗi 
 + ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_report.PNG) : mở Hộp nhập thông tin user đóng góp các ý kiến dành cho trường hợp lỗi đang gặp phải. 
-+ ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/close_border.png) : button đóng. 
++ ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/close_border.png) : nút đóng. 
 
 B3. Click icon  ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/close_border.png) -> ẩn ds các button các button thành phần để sử dụng dành cho chức năng user report
 
@@ -52,8 +52,8 @@ Click vào icon ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/b
 
  ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/report_5.PNG)
 
-**Người dùng có thể add một trong các lựa chọn sau: 
-Click vào icon ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/location.PNG)  thì có  để cung cấp vị trí hiện tại của mình khi gặp lỗi -> Hiển thị một icon location sẽ được add vào phần includes và icon ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/location.PNG)  sẽ được đổi sang màu xám . 
+** Người dùng có thể thêm một trong các lựa chọn sau: 
+Click vào icon ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/location.PNG)  thì có  để cung cấp vị trí hiện tại của mình khi gặp lỗi -> Hiển thị một icon location sẽ được add vào phần includes và icon ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/location.PNG)  sẽ được đổi sang màu xám. 
 
  ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/report_6.png)
 
