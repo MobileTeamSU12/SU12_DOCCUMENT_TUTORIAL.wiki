@@ -4,8 +4,8 @@
 3. Upload sau báo lỗi không thể update.
 
 # Cách khắc phục:
-+ khắc phục **mục 1**: Ứng dụng chưa được cấp quyền truy cập bộ nhớ (read/write) vì vậy cần cấp quyền để ứng dụng hoạt động [hướng dẫn](ss.com) .
-+ khắc phục **mục 2**: Ứng dụng chưa được cấp quyền truy cập camera vì vậy cần cấp quyền để ứng dụng hoạt động [hướng dẫn](ss.com) .
++ khắc phục **mục 1**: Ứng dụng chưa được cấp quyền truy cập bộ nhớ (read/write) vì vậy cần cấp quyền để ứng dụng hoạt động [hướng dẫn](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/wiki/Kh%E1%BA%AFc-Ph%E1%BB%A5c-l%E1%BB%97i-ch%E1%BB%A5p-%E1%BA%A3nh-v%C3%A0-upload-%E1%BA%A3nh#1c%E1%BA%A5p-quy%E1%BB%81n-s%E1%BB%AD-d%E1%BB%A5ng-khi-s%E1%BB%AD-d%E1%BB%A5ng-app) .
++ khắc phục **mục 2**: Ứng dụng chưa được cấp quyền truy cập camera vì vậy cần cấp quyền để ứng dụng hoạt động [hướng dẫn](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/wiki/Kh%E1%BA%AFc-Ph%E1%BB%A5c-l%E1%BB%97i-ch%E1%BB%A5p-%E1%BA%A3nh-v%C3%A0-upload-%E1%BA%A3nh#1c%E1%BA%A5p-quy%E1%BB%81n-s%E1%BB%AD-d%E1%BB%A5ng-khi-s%E1%BB%AD-d%E1%BB%A5ng-app) .
 + khắc phục **mục 3**: Ảnh khi chụp để upload sau đã bị xóa vì vậy cần xóa ca bảo trì hoặc checklist... upload sau và thao tác thực hiện lại và upload trực tiếp.
 
 # I.	Các bước cấp quyền sử dụng app MobiMap:
