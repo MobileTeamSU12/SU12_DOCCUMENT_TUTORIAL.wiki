@@ -1,3 +1,13 @@
+# Một một lỗi thường gặp:
+1. Nhấn vào khung chụp ảnh sau đó chụp ảnh nhưng ảnh không hiện thị trong khung chụp ảnh.
+2. Nhấn vào khung chụp ảnh văng ứng dụng.
+3. Upload sau báo lỗi không thể update.
+
+# Cách khắc phục:
++ khắc phục **mục 1**: Ứng dụng chưa được cấp quyền truy cập bộ nhớ (read/write) vì vậy cần cấp quyền để ứng dụng hoạt động [hướng dẫn](ss.com) .
++ khắc phục **mục 2**: Ứng dụng chưa được cấp quyền truy cập camera vì vậy cần cấp quyền để ứng dụng hoạt động [hướng dẫn](ss.com) .
++ khắc phục **mục 3**: Ảnh khi chụp để upload sau đã bị xóa vì vậy cần xóa ca bảo trì hoặc checklist... upload sau và thao tác thực hiện lại và upload trực tiếp.
+
 # I.	Các bước cấp quyền sử dụng app MobiMap:
 ## 1.	Cấp quyền sử dụng khi sử dụng app:
 -	B1: mở app lần đầu -> hiển thị các dialog cấp quyền sử dụng app MobiMap. NSD thao tác các bước như ảnh bên dưới. Sau khi thực hiện xong các bước -> app được cấp quyền sử dụng và các lần sử dụng tiếp theo không cần cấp quyền lại -> Chuyển sang B2.
