@@ -1,7 +1,8 @@
 ## A. Mục đích
-giúp người dùng phản hồi lỗi trong quá trình sử dụng tool giúp nhân viên hỗ trợ ghi nhận và xác định được nguyên nhân sớm nhất để hỗ trợ người dùng các trường hợp lỗi một cách nhanh chóng.
+Người có thể phản hồi dùng phản hồi các trường hợp lỗi trong quá trình sử dụng tool, giúp nhân viên hỗ trợ ghi nhận và xác định được nguyên nhân sớm nhất và đồng thời có thể hỗ trợ người dùng một cách nhanh chóng.
+
 ## B.Hướng dẫn sử dụng 
-### 1. Report lỗi
+### 1. Báo lỗi cho ISC
 
 B1. Click icon app  mobimap fcam trên thiết bị điện thoại -> Hiển thị MH Login
 
@@ -34,7 +35,7 @@ B1. Click vào icon   ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTO
 B2. Click vào icon   ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/chophep.PNG)  để tiến hành quay phim lại các thao tác hiện tại của người dùng.
 -> Clip vừa được quay sẽ được lưu trong bộ nhớ của thiết bị di động.
 
-### 4. Dialog đóng góp ý kiến trường hợp lỗi
+### 4. Nhập thông tin mô tả lỗi
 
 Click vào icon ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/image_report.PNG)  ->  sẽ xuất hiện một hiển thị dialog New Report để người dùng có thể nhập các trường hợp lỗi gặp phải trực tiếp vào đó để gửi về cho đội hỗ trợ.
 + Button ![](https://github.com/MobileTeamSU12/SU12_DOCCUMENT_TUTORIAL/blob/main/Doccument_Image_Tutorial/clear.PNG)  : refresh lại form report 
